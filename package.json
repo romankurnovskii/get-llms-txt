@@ -67,7 +67,7 @@
     "glob": "^14.0.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@swc/core": "1.16.22",
     "@swc/jest": "0.2.39",
     "@types/jest": "^30.0.0",
