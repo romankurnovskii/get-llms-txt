@@ -59,15 +59,9 @@
     "prepublishOnly": "npm run type-check && npm run build && npm test && npm run format:check && npm run lint"
   },
   "lint-staged": {
-    "*.{ts,tsx,js,jsx}": [
-      "biome check --write"
-    ]
+    "*.{ts,tsx,js,jsx}": ["biome check --write"]
   },
-  "files": [
-    "dist",
-    "LICENSE",
-    "README.md"
-  ],
+  "files": ["dist", "LICENSE", "README.md"],
   "dependencies": {
     "commander": "^15.1.0",
     "glob": "^15.0.3"
