@@ -1,6 +1,6 @@
 {
   "name": "get-llms-txt",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "packageManager": "pnpm@10.34.7",
   "description": "Generate LLM-friendly llms.txt files from markdown and MDX content files",
   "license": "MIT",
@@ -64,19 +64,19 @@
   "files": ["dist", "LICENSE", "README.md"],
   "dependencies": {
     "commander": "^15.1.0",
-    "glob": "^15.0.3"
+    "glob": "^15.0.9"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
-    "@swc/core": "1.16.30",
+    "@swc/core": "1.16.32",
     "@swc/jest": "0.2.39",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.11",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.1",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=22.0.0"
