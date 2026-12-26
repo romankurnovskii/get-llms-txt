@@ -59,23 +59,29 @@
     "prepublishOnly": "npm run type-check && npm run build && npm test && npm run format:check && npm run lint"
   },
   "lint-staged": {
-    "*.{ts,tsx,js,jsx}": ["biome check --write"]
+    "*.{ts,tsx,js,jsx}": [
+      "biome check --write"
+    ]
   },
-  "files": ["dist", "LICENSE", "README.md"],
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
   "dependencies": {
     "commander": "^15.1.0",
-    "glob": "^15.0.9"
+    "glob": "^15.0.15"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@swc/core": "1.16.32",
     "@swc/jest": "0.2.39",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "lint-staged": "^17.7.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   },
   "engines": {
