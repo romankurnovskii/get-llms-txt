@@ -50,22 +50,25 @@ jobs:
           fi
 
       - name: Install Dependencies
+        if: steps.check.outputs.should_publish == 'true' || github.event_name != 'push'
         run: |
           pnpm install --frozen-lockfile
           pnpm test
-        working-directory: .
 
       - name: Build
+        if: steps.check.outputs.should_publish == 'true' || github.event_name != 'push'
         run: pnpm run build
-        working-directory: .
 
       - name: Package
+        if: steps.check.outputs.should_publish == 'true' || github.event_name != 'push'
         run: npm pack
 
       - name: Publish to npm
         if: steps.check.outputs.should_publish == 'true'
         run: pnpm publish --no-git-checks --access public
 
+      # Kept for workflow_dispatch/release: recovers a failed action-gh-release
+      # by re-uploading the tarball (see #40, #38).
       - name: Upload Assets to Release
         if: steps.check.outputs.should_publish == 'true' || github.event_name != 'push'
         uses: softprops/action-gh-release@v3
